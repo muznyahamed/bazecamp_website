@@ -1,0 +1,9 @@
+[
+  { "question": "How do I become an AI engineer in Sri Lanka?", "answer": "Build real AI projects, get feedback from working engineers, and show proof to employers. BazeCamp packs all three into a 5-level ladder that ends in hackathons watched by hiring partners." },
+  { "question": "Do I need a degree to join BazeCamp?", "answer": "No. You need basic Python. Your level and score show what you can do, whatever your background." },
+  { "question": "How much does BazeCamp cost?", "answer": "Level 1 is free. [Add pricing for higher levels, e.g. per level or monthly, in LKR.]" },
+  { "question": "Is BazeCamp online or in Colombo?", "answer": "[Online with in-person hackathons in Colombo — confirm format.]" },
+  { "question": "Is a job guaranteed?", "answer": "No honest program can promise that. What we guarantee is a verified score and portfolio that hiring partners actually look at." },
+  { "question": "How is BazeCamp different from an AI bootcamp?", "answer": "Bootcamps teach a course and end. BazeCamp scores your individual work over months and connects the top builders directly to companies." },
+  { "question": "How can my company hire from BazeCamp?", "answer": "Become a hiring partner to browse scored portfolios, or sponsor a hackathon challenge with your own problem." }
+]
