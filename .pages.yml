@@ -1,0 +1,147 @@
+# Pages CMS config — https://pagescms.org/docs/
+# Sign in at https://app.pagescms.org with GitHub to edit events and media.
+media:
+  input: media
+  output: /media
+
+content:
+  - name: events
+    label: Events
+    type: file
+    path: content/events.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date & time
+        type: date
+        required: true
+        description: Sri Lanka time (Asia/Colombo). Past dates move to Event history automatically.
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
+      - name: format
+        label: Format
+        type: select
+        options:
+          values: [Workshop, Bootcamp, Hackathon, PBL sprint, Meetup, Webinar, Tutoring]
+      - name: location
+        label: Location
+        type: string
+        description: Venue, campus or "Online"
+      - name: description
+        label: Description
+        type: text
+      - name: register_url
+        label: Registration link
+        type: string
+        description: Must start with https:// (e.g. a Google Form). Leave empty to hide the button.
+      - name: cover
+        label: Cover image
+        type: image
+
+  - name: media
+    label: Photos & videos
+    type: file
+    path: content/media.json
+    format: json
+    list: true
+    fields:
+      - name: caption
+        label: Caption
+        type: string
+      - name: image
+        label: Photo
+        type: image
+        description: Use either a photo, a video file, or a YouTube link.
+      - name: video
+        label: Short video file (MP4)
+        type: file
+        description: Keep it under 20 MB. For longer videos, use a YouTube link instead.
+        options:
+          extensions: [mp4, webm]
+      - name: youtube
+        label: YouTube link
+        type: string
+        description: e.g. https://www.youtube.com/watch?v=… or a YouTube Shorts link
+      - name: event
+        label: Event title
+        type: string
+        description: Type the event's title exactly to show this item on that event's page. Optional.
+
+  - name: faq
+    label: FAQ
+    type: file
+    path: content/faq.json
+    format: json
+    list: true
+    fields:
+      - name: question
+        label: Question
+        type: string
+        required: true
+      - name: answer
+        label: Answer
+        type: text
+        required: true
+
+  - name: site
+    label: Site settings, links & contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: signup_url
+        label: "Start Level 1" sign-up link
+        type: string
+        description: https:// link used by every "Start Level 1" button (e.g. your sign-up form)
+      - name: hiring_partner_url
+        label: "Become a hiring partner" link
+        type: string
+        description: https:// link. If empty, the button opens an email to the contact email below.
+      - name: sponsor_url
+        label: "Sponsor a hackathon" link
+        type: string
+        description: https:// link. If empty, uses the hiring partner link or contact email.
+      - name: leaderboard_url
+        label: Leaderboard link
+        type: string
+        description: https:// link. The footer "Leaderboard" link only shows when this is filled.
+      - name: next_hackathon_date
+        label: Next hackathon date
+        type: string
+        description: e.g. 14 February 2027. Shows the hero trust line (with the two numbers below) and the urgency line in the final call-to-action.
+      - name: hiring_partners
+        label: Number of hiring partners
+        type: string
+        description: The hero trust line only shows when the date and both numbers are filled.
+      - name: builders_on_ladder
+        label: Number of builders on the ladder
+        type: string
+      - name: email
+        label: Contact email
+        type: string
+        description: Also turns on the "Get hackathon dates first" box in the footer (it opens an email to this address).
+      - name: whatsapp
+        label: WhatsApp number
+        type: string
+        description: With country code, e.g. +94 77 123 4567
+      - name: address
+        label: Colombo address
+        type: string
+      - name: linkedin
+        label: LinkedIn URL
+        type: string
+      - name: facebook
+        label: Facebook URL
+        type: string
+      - name: instagram
+        label: Instagram URL
+        type: string
+      - name: tiktok
+        label: TikTok URL
+        type: string
